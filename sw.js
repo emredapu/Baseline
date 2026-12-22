@@ -1,4 +1,4 @@
-const CACHE = "baseline-v6";
+const CACHE = "baseline-v7";
 const FILES = ["./", "./index.html", "./manifest.webmanifest", "./icon.svg"];
 
 self.addEventListener("install", event => {
